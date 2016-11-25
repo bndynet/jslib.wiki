@@ -1,4 +1,4 @@
-**Requires**: bootstrap.css, style.css, jQuery, init.js
+**Files**: bootstrap.css, style.css, jQuery, init.js
 
 ```html
 <link href="css/bootstrap.css" rel="stylesheet" />
