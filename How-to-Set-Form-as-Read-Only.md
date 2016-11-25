@@ -1,5 +1,3 @@
-**Files**: bootstrap.css, style.css, jQuery, init.js
-
 ```html
 <link href="css/bootstrap.css" rel="stylesheet" />
 <link href="css/style.css" rel="stylesheet" />
