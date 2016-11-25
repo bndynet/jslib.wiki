@@ -21,7 +21,7 @@ $('#chkAll').checkAll('.child', {
 
 **Dependencies:** jQuery, jQuery Validation, Bootstrap
 
-![](src/images/demo_form.png)
+![](https://raw.githubusercontent.com/BndyNet/jslib/master/src/images/demo_form.png)
 
 
 ## [Dialog Component](http://bndy.net/html/demo_dialog.html)
